@@ -1,0 +1,10 @@
+
+function EmptyState({ message = "No data available yet." }) {
+  return (
+    <div className="text-center py-10 text-gray-500">
+      <p className="text-lg">{message}</p>
+    </div>
+  );
+}
+
+export default EmptyState;
